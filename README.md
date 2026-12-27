@@ -20,4 +20,5 @@ Then open <http://localhost:8000>.
 
 - Pages are in English. Privacy policies are in English and Japanese; change both together.
 - Do not delete the `CNAME` file. GitHub creates it when the custom domain is saved.
+- `app-ads.txt` says who may sell ads in the apps. AdMob looks for it at the root of the site, so do not move it.
 - The font is IBM Plex Mono, under the SIL Open Font License (`assets/ibm-plex-mono-LICENSE.txt`).
